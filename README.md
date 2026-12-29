@@ -1,5 +1,5 @@
-# One-Line Recipe for the Perfect Grilled Cheese Sandwich
+# Your Alarm Clock Went on Strike
 
-Butter the outside of two sourdough slices, layer sharp cheddar and a little mozzarella between them, and toast low and slow until deeply golden and the cheese pulls in long strings.
+My alarm clock resigned this morning, citing years of being snoozed, ignored, and blamed for mornings it never asked to start.
 
 Run: `python3 main.py`

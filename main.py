@@ -1,6 +1,6 @@
-"""One-Line Recipe for the Perfect Grilled Cheese Sandwich"""
+"""Your Alarm Clock Went on Strike"""
 
-ENTRY = 'Butter the outside of two sourdough slices, layer sharp cheddar and a little mozzarella between them, and toast low and slow until deeply golden and the cheese pulls in long strings.'
+ENTRY = 'My alarm clock resigned this morning, citing years of being snoozed, ignored, and blamed for mornings it never asked to start.'
 
 if __name__ == "__main__":
     print(ENTRY)
