@@ -1,5 +1,5 @@
-# Your Alarm Clock Went on Strike
+# Monday Ate My Alarm
 
-My alarm clock resigned this morning, citing years of being snoozed, ignored, and blamed for mornings it never asked to start.
+Monday ate my alarm, chewed up my motivation, and left only a sticky note that said: good luck out there.
 
 Run: `python3 main.py`
