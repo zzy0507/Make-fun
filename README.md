@@ -1,5 +1,5 @@
-# Monday Ate My Alarm
+# Your Umbrella Broke in the Rain
 
-Monday ate my alarm, chewed up my motivation, and left only a sticky note that said: good luck out there.
+My umbrella quit mid-storm because even it was tired of pretending one thin layer of fabric could negotiate with the sky.
 
 Run: `python3 main.py`
